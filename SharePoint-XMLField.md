@@ -1,6 +1,7 @@
 Elements and attributes
 The following sections describe attributes, child elements, and parent elements.
-Origina em:
+
+Original em:
 https://docs.microsoft.com/en-us/sharepoint/dev/schema/field-element-field
 
 Attributes
